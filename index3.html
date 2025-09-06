@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Image Toggle</title>
+</head>
+<body>
+    <h2>Simple Image Toggle</h2>
+    <img id="Image" src="sunset.jpeg" width="200">
+    <br>
+    <br>
+    <button onclick="toggleImage()">Click to chnge Image</button>
+    <script>
+    let images = ["sunset.jpeg", "sunset2.jpeg", "sunset3.jpeg"];
+    let index = 0;
+    function toggleImage(){
+        index = (index + 1)% images.length;
+        document.getElementById("Image").src = images[index];
+    }
+
+    </script>
+
+</body>
+</html>
